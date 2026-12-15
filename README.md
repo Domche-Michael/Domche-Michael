@@ -1,16 +1,37 @@
-## Hi there 👋
+# Yves Michaël Domche Koudjou
 
-<!--
-**Domche-Michael/Domche-Michael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technicien réseaux et systèmes · Cisco CCNA · Enseignant en informatique**
+*Network & Systems Technician · Cisco CCNA · Computer Science Educator* — Ottawa–Gatineau, Canada
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yves--michael--domche--koudjou-0A66C2?logo=linkedin)](https://www.linkedin.com/in/yves-michael-domche-koudjou)
+[![Portfolio](https://img.shields.io/badge/Portfolio-domche--michael.github.io-2E7D32)](https://domche-michael.github.io)
+[![Email](https://img.shields.io/badge/Email-domchemichael%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:domchemichael@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👋 À propos
+- 🎓 Étudiant en **Techniques des systèmes informatiques** au Collège La Cité (Ottawa) – fin des études : avril 2027
+- 🛠️ Soutien informatique et administration des **laboratoires réseau de l'I.T.A.C.** (Collège La Cité) depuis septembre 2025
+- 👨‍🏫 Plus de **10 ans d'enseignement de l'informatique**; j'enseigne **Linux** au Collège La Cité
+- 🏅 **Cisco CCNA (200-301)** – en préparation : **CCNA Automation**
+- 🎯 Objectif : administration réseau et systèmes, cybersécurité, enseignement collégial des TI
+
+### 🧰 Compétences
+| Domaine | Technologies |
+|---|---|
+| Réseaux | Cisco IOS, VLAN, 802.1Q, STP, EtherChannel, routage inter-VLAN, OSPF, HSRP, DHCP, NAT, ACL, Wi-Fi (WLC 9800) |
+| Sécurité | Port security, DHCP snooping, DAI, pfSense, segmentation/DMZ, RADIUS (NPS), Wazuh (SIEM) |
+| Systèmes | Windows Server 2022 (AD DS, DNS, DHCP, GPO, NPS), Microsoft 365 / Entra, Linux (Ubuntu, Debian), Apache2 |
+| Virtualisation & stockage | Proxmox VE, VMware, Hyper-V, Dell PowerEdge R730 (iDRAC, RAID), TrueNAS (iSCSI, NFS, SMB) |
+| Automatisation | Python (Netmiko), Ansible, Bash, Git/GitHub |
+
+### 📂 Projets
+| Projet | Description |
+|---|---|
+| [CCNA-Labs-Portfolio](https://github.com/Domche-Michael/CCNA-Labs-Portfolio) | 12 thèmes de labos CCNA : VLAN, STP, EtherChannel, DHCP, NAT, ACL, OSPF, EIGRP, HSRP, sans-fil, dépannage |
+| Laboratoire d'infrastructure *(documentation à venir)* | Proxmox sur Dell R730 : pfSense, 8 VLAN, Active Directory, RADIUS/NPS, Wazuh, WLC 9800-CL |
+| Automatisation réseau *(documentation à venir)* | Netmiko et Ansible sur une topologie OSPF (EVE-NG) : inventaire, sauvegardes, validation |
+| Stockage *(documentation à venir)* | TrueNAS : cibles iSCSI pour Windows et Linux, partages NFS et SMB |
+
+---
+<sub>🇬🇧 Network & systems technician (Cisco CCNA) and computer science educator based in Ottawa–Gatineau. Hands-on with Cisco networking, Windows Server/Active Directory, Linux, virtualization (Proxmox, VMware, Hyper-V), network security and automation (Python/Netmiko, Ansible).</sub>
