@@ -30,7 +30,7 @@
 | Projet | Description |
 |---|---|
 | [CCNA-Labs-Portfolio](https://github.com/Domche-Michael/CCNA-Labs-Portfolio) | 12 thèmes de labos CCNA : VLAN, STP, EtherChannel, DHCP, NAT, ACL, OSPF, EIGRP, HSRP, sans-fil, dépannage |
-| Laboratoire d'infrastructure *(documentation à venir)* | Proxmox sur Dell R730 : pfSense, 8 VLAN, Active Directory, RADIUS/NPS, Wazuh, WLC 9800-CL |
+| [homelab-infrastructure](https://github.com/Domche-Michael/homelab-infrastructure) | Proxmox sur Dell R730 : pfSense, 8 VLAN, Active Directory, RADIUS/NPS, Wazuh, WLC 9800-CL |
 | Automatisation réseau *(documentation à venir)* | Netmiko et Ansible sur une topologie OSPF (EVE-NG) : inventaire, sauvegardes, validation |
 | Stockage *(documentation à venir)* | TrueNAS : cibles iSCSI pour Windows et Linux, partages NFS et SMB |
 
