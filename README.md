@@ -14,7 +14,7 @@
 - 🛠️ Soutien informatique et administration des **laboratoires réseau de l'I.T.A.C.** (Collège La Cité) depuis septembre 2025
 - 👨‍🏫 Plus de **10 ans d'enseignement de l'informatique**; j'enseigne **Linux** au Collège La Cité
 - 🏅 **Cisco CCNA (200-301)** – en préparation : **CCNA Automation**
-- 🎯 Objectif : administration réseau et systèmes, cybersécurité, enseignement collégial des TI
+- 🎯 **Objectif : administrateur réseau et cybersécurité**
 
 ### 🧰 Compétences
 | Domaine | Technologies |
@@ -22,6 +22,7 @@
 | Réseaux | Cisco IOS, VLAN, 802.1Q, STP, EtherChannel, routage inter-VLAN, OSPF, HSRP, DHCP, NAT, ACL, Wi-Fi (WLC 9800) |
 | Sécurité | Port security, DHCP snooping, DAI, pfSense, segmentation/DMZ, RADIUS (NPS), Wazuh (SIEM) |
 | Systèmes | Windows Server 2022 (AD DS, DNS, DHCP, GPO, NPS), Microsoft 365 / Entra, Linux (Ubuntu, Debian), Apache2 |
+| Soutien technique | Diagnostic, réparation et maintenance de premier niveau des ordinateurs, installation de systèmes, câblage |
 | Virtualisation & stockage | Proxmox VE, VMware, Hyper-V, Dell PowerEdge R730 (iDRAC, RAID), TrueNAS (iSCSI, NFS, SMB) |
 | Automatisation | Python (Netmiko), Ansible, Bash, Git/GitHub |
 
@@ -34,4 +35,4 @@
 | Stockage *(documentation à venir)* | TrueNAS : cibles iSCSI pour Windows et Linux, partages NFS et SMB |
 
 ---
-<sub>🇬🇧 Network & systems technician (Cisco CCNA) and computer science educator based in Ottawa–Gatineau. Hands-on with Cisco networking, Windows Server/Active Directory, Linux, virtualization (Proxmox, VMware, Hyper-V), network security and automation (Python/Netmiko, Ansible).</sub>
+<sub>🇬🇧 Network & systems technician (Cisco CCNA) and computer science educator based in Ottawa–Gatineau. Goal: network and cybersecurity administrator. Hands-on with Cisco networking, first-level PC hardware repair, Windows Server/Active Directory, Linux, virtualization (Proxmox, VMware, Hyper-V), network security and automation (Python/Netmiko, Ansible).</sub>
