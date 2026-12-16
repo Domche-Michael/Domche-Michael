@@ -21,7 +21,7 @@
 |---|---|
 | Réseaux | Cisco IOS, VLAN, 802.1Q, STP, EtherChannel, routage inter-VLAN, OSPF, HSRP, DHCP, NAT, ACL, Wi-Fi (WLC 9800) |
 | Sécurité | Port security, DHCP snooping, DAI, pfSense, segmentation/DMZ, RADIUS (NPS), Wazuh (SIEM) |
-| Systèmes | Windows Server 2022 (AD DS, DNS, DHCP, GPO, NPS), Microsoft 365 / Entra, Linux (Ubuntu, Debian), Apache2 |
+| Systèmes | Windows Server 2022 (AD DS, DNS, DHCP, GPO, NPS), Microsoft 365 / Entra, Linux (Ubuntu, Debian), Apache2, BIND9, rsyslog, iptables |
 | Soutien technique | Diagnostic, réparation et maintenance de premier niveau des ordinateurs, installation de systèmes, câblage |
 | Virtualisation & stockage | Proxmox VE, VMware, Hyper-V, Dell PowerEdge R730 (iDRAC, RAID), TrueNAS (iSCSI, NFS, SMB) |
 | Automatisation | Python (Netmiko), Ansible, Bash, Git/GitHub |
@@ -32,7 +32,8 @@
 | [CCNA-Labs-Portfolio](https://github.com/Domche-Michael/CCNA-Labs-Portfolio) | 12 thèmes de labos CCNA : VLAN, STP, EtherChannel, DHCP, NAT, ACL, OSPF, EIGRP, HSRP, sans-fil, dépannage |
 | [homelab-infrastructure](https://github.com/Domche-Michael/homelab-infrastructure) | Proxmox sur Dell R730 : pfSense, 8 VLAN, Active Directory, RADIUS/NPS, Wazuh, WLC 9800-CL |
 | [network-automation](https://github.com/Domche-Michael/network-automation) | Netmiko sur une topologie OSPF de 10 routeurs (EVE-NG) : inventaire, sauvegardes, modification de configuration · Ansible en préparation |
-| Stockage *(documentation à venir)* | TrueNAS : cibles iSCSI pour Windows et Linux, partages NFS et SMB |
+| [enterprise-storage](https://github.com/Domche-Michael/enterprise-storage) | TrueNAS (ZFS) sous Hyper-V : SAN iSCSI et NAS NFS/SMB vers Windows Server 2025 et Ubuntu |
+| [linux-server-administration](https://github.com/Domche-Michael/linux-server-administration) | SSH par clé, PAM, iptables, rsyslog, Apache2, BIND9, scripts Bash et cron |
 
 ---
 <sub>🇬🇧 Network & systems technician (Cisco CCNA) and computer science educator based in Ottawa–Gatineau. Goal: network and cybersecurity administrator. Hands-on with Cisco networking, first-level PC hardware repair, Windows Server/Active Directory, Linux, virtualization (Proxmox, VMware, Hyper-V), network security and automation (Python/Netmiko, Ansible).</sub>
