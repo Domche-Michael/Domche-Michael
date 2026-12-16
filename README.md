@@ -33,6 +33,8 @@
 | [homelab-infrastructure](https://github.com/Domche-Michael/homelab-infrastructure) | Proxmox sur Dell R730 : pfSense, 8 VLAN, Active Directory, RADIUS/NPS, Wazuh, WLC 9800-CL |
 | [network-automation](https://github.com/Domche-Michael/network-automation) | Netmiko sur une topologie OSPF de 10 routeurs (EVE-NG) : inventaire, sauvegardes, modification de configuration · Ansible en préparation |
 | [enterprise-storage](https://github.com/Domche-Michael/enterprise-storage) | TrueNAS (ZFS) sous Hyper-V : SAN iSCSI et NAS NFS/SMB vers Windows Server 2025 et Ubuntu |
+| [ospf-multiarea-lab](https://github.com/Domche-Michael/ospf-multiarea-lab) | OSPFv2 multizone sur EVE-NG : 10 routeurs, zones Stub/NSSA, bascule, LSA 7 → 5, dépannage |
+| [enterprise-wifi-9800](https://github.com/Domche-Michael/enterprise-wifi-9800) | Contrôleur Cisco 9800-CL sous Proxmox : 2 SSID WPA2, VLAN, points d'accès |
 | [linux-server-administration](https://github.com/Domche-Michael/linux-server-administration) | SSH par clé, PAM, iptables, rsyslog, Apache2, BIND9, scripts Bash et cron |
 
 ---
